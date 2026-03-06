@@ -1,0 +1,79 @@
+HARAPRASAD SWAIN
+Associate Consultant
+Hyderabad |+91 7377954574 |swainharaprasad0@gmail.com | LinkedIn
+
+SUMMARY
+Software professional with 1.5 years of experience, including 13 Months as an Associate Consultant working on
+SAI360 GRC solutions and 5 months as a Software Engineer intern. Proficient in HTML, CSS, Vue.js, JavaScript,
+and SQL, with hands-on experience in developing and supporting enterprise-level applications. A strong team
+player focused on creating user-friendly, efficient solutions. Currently seeking a growth-oriented role to
+further develop and expand technical skills
+
+TECHNICAL SKILLS
+Database: PostgreSQL, MSSQL Server, Oracle SQL, GraphQL.
+Client Owned Application: SAI 360 GRC.
+Frontend Technologies: HTML, CSS, Java Script, Vue.js.
+Data Visualization: Power BI.
+API: Postman API.
+OS: Unix, Windows.
+Ticketing Tool: Jira, Salesforce.
+
+
+EXPERIENCE
+Trainee Associate Consultant, Adaps digitale pvt ltd                                   May 2024 – May 2025
+
+Project: SAI360 GRC – Signal Iduna
+Configured the SAI360 GRC solution to align with specific client business requirements,
+ensuring smooth process transitions
+Developed and implemented custom functionality and triggers using JavaScript to enhance
+automation and business workflow logic.
+Retrieved data from the backend using GraphQL and displayed it on the frontend,
+integrating smoothly with the existing Vue.js framework within the GRC solutions
+Used GraphQL and SQL queries to fetch data from the backend, ensuring efficient data
+flow and minimal load times for users
+Built interactive portlets and screens using Vue.js, HTML, and CSS, delivering intuitive and
+responsive user interfaces
+Extracted and managed data using PostgreSQL, writing advanced queries including
+recursive CTEs and complex joins for efficient data retrieval and reporting.
+
+Project: SAI360 GRC – ESMA
+Worked on SAI360 GRC solutions, implementing dynamic web reports using integrated Vue.js
+based on user requirements.
+Upgraded legacy XML-based web portlets and screens to modern technologies (HTML, CSS,
+Vue.js) after the migration of SAI360 GRC to version 3, ensuring compatibility and
+functionality.
+Extracted and manipulated data from client databases using MSSQL queries
+including JOIN, CTEs, window functions, Pivoting, and stored procedures.
+Integrated external data sources into the client environment using Postman API for
+seamless data exchange
+Collaborated with cross-functional teams to integrate JSON-based APIs.
+
+
+Software Engineer intern, Vedalytisc software solutions.                              Jan 2024 - May 2024
+Proficient in HTML, CSS, JavaScript, and front-end frameworks such as React and Tailwind CSS
+Experienced in building dynamic web pages and developing modular, reusable components for
+scalable front-end applications
+Strong SQL foundation with hands-on experience in Oracle and PostgreSQL databases
+Skilled in writing complex SQL queries, including joins, subqueries, CTEs, and optimized PL/SQL
+code
+Familiar with working with JSON data structures and integrating APIs into web applications
+Demonstrated strong problem-solving skills and attention to detail in debugging and application
+development
+
+
+
+
+EDUCATION
+Master of Computer Application                             Dec 2021 – Nov 2023
+Osmania University, Hyderabad
+
+
+Bachelor of Science                                        May 2018 - May 2021
+Berhampur University, Odisha
+B.Sc. in Electronics
+
+
+ADDITIONAL INFORMATION
+Languages: English, Hindi, Odia.
+Certifications: SAI 360 Functional Administrator, Oracle certified Database programming
+with SQL, SQL Hacker Rank.
