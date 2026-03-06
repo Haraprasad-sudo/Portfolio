@@ -12,7 +12,7 @@ const Introduction = () => {
           transition={{ duration: 0.6 }}
         >
           <img 
-            src="/attached_assets/DSC_1029~2.jpg" 
+            src="../attached_assets/DSC_1029~2.jpg" 
             alt="Professional headshot portrait" 
             className="rounded-xl shadow-xl w-full h-auto" 
           />
